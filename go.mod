@@ -1,6 +1,6 @@
 module github.com/milonoir/business-club-game
 
-go 1.24
+go 1.25.0
 
 require (
 	github.com/dustin/go-humanize v1.0.1
@@ -24,6 +24,6 @@ require (
 	github.com/rivo/uniseg v0.4.3 // indirect
 	golang.org/x/sys v0.5.0 // indirect
 	golang.org/x/term v0.5.0 // indirect
-	golang.org/x/text v0.7.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
